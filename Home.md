@@ -57,18 +57,16 @@ Please replace this example console screen shot
 BMI Calculator
 
 Web Screen Shots
-Please replace or remove these web example screen shots
+
 
   
 BMI Chart Used
 BMI Chart
 
 Black Box OR Unit Tests
-Test No	Proposed Test	Data Entered	Expected Result	Actual Result	Comments
-01	Underweight min	height = 1.625, weight = 45.5	BMI = 17		
-02	Underweight max	height = 1.625, weight = 47.1	BMI = 18		
-The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests
-Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests. This must be shared if working as pair programmers
+https://1drv.ms/w/s!AjTyks8KmyiJjkppQjGyxu9WtaDR?e=IMI85r
+
+
 
 Evaluation
 The student should add five limitations or useful extensions that could be added to the application
@@ -79,3 +77,4 @@ I will use more context
 I will decide specifically whos BMI is the highest
 I will convert less
 
+> 
