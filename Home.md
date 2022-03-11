@@ -45,7 +45,7 @@ A Mobile Phone App version of the calculator or
 Adding adjustments for BAME, and Children
 Design
 UML Activity Diagram
-<img width="655" alt="image" src="https://user-images.githubusercontent.com/91390530/157932154-4722f6a3-0aa8-4cb7-a765-2237282b5243.png">
+<img width="818" alt="image" src="https://user-images.githubusercontent.com/91390530/157958492-5ef134e3-43b7-4a17-848e-2021d7a1e868.png">
 
 UML Class Diagram (10 Marks)
 ![image](https://user-images.githubusercontent.com/91390530/157932356-61c44472-7365-456c-9d89-cd1e0f128392.png)
