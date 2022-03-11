@@ -67,10 +67,13 @@ BMI Chart
 Black Box OR Unit Tests
 <img width="534" alt="image" src="https://user-images.githubusercontent.com/91390530/157930311-f870ace8-ea04-4152-b3ef-b51b5d0fffe4.png">
 
+<img width="534" alt="image" src="https://user-images.githubusercontent.com/91390530/157930488-22badd3e-4f40-419b-97b7-5fde23b9eccd.png">
 
 
 
 Evaluation
+<img width="534" alt="image" src="https://user-images.githubusercontent.com/91390530/157930519-99ed3bff-da16-43be-a8a8-e7761d004500.png">
+
 The student should add five limitations or useful extensions that could be added to the application
 
 I will add more details for more races and sex groups
