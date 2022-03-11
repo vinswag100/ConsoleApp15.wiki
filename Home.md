@@ -65,7 +65,8 @@ BMI Chart Used
 BMI Chart
 
 Black Box OR Unit Tests
-https://1drv.ms/w/s!AjTyks8KmyiJjkppQjGyxu9WtaDR?e=IMI85r
+<img width="534" alt="image" src="https://user-images.githubusercontent.com/91390530/157930311-f870ace8-ea04-4152-b3ef-b51b5d0fffe4.png">
+
 
 
 
