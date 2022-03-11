@@ -65,10 +65,6 @@ BMI Chart Used
 BMI Chart
 
 Black Box OR Unit Tests
-<img width="534" alt="image" src="https://user-images.githubusercontent.com/91390530/157930311-f870ace8-ea04-4152-b3ef-b51b5d0fffe4.png">
-
-<img width="534" alt="image" src="https://user-images.githubusercontent.com/91390530/157930488-22badd3e-4f40-419b-97b7-5fde23b9eccd.png">
-
 
 
 Evaluation
@@ -76,10 +72,10 @@ Evaluation
 
 The student should add five limitations or useful extensions that could be added to the application
 
-I will add more details for more races and sex groups
-I will add more weight classes
-I will use more context
-I will decide specifically whos BMI is the highest
-I will convert less
+1.I will add more details for more races and sex groups
+2.I will add more weight classes
+3.I will use more context
+4.I will decide specifically whos BMI is the highest
+5.I will convert less
 
 > 
