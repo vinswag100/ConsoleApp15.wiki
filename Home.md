@@ -39,7 +39,10 @@ A Mobile Phone App version of the calculator or
 Adding adjustments for BAME, and Children
 Design
 UML Activity Diagram
-"C:\Users\vince\Downloads\UML ACTIVITY PROGRAM.epgz"
+<g xmlns="http://www.w3.org/2000/svg" xmlns:p="http://www.evolus.vn/Namespace/Pencil" p:type="Shape" p:def="Evolus.Common:PlainTextV2" id="9a57755d70144db7adcd137239ece3e4" transform="matrix(1,0,0,1,262.00000780820847,342.00001019239426)"><p:metadata><p:property name="disabled"><![CDATA[false]]></p:property><p:property name="width"><![CDATA[100,0]]></p:property><p:property name="fixedWidth"><![CDATA[false]]></p:property><p:property name="label"><![CDATA["C:\Users\vince\Downloads\UML ACTIVITY PROGRAM.epgz"]]></p:property><p:property name="textColor"><![CDATA[#000000FF]]></p:property><p:property name="textFont"><![CDATA["Liberation Sans",Arial,sans-serif|normal|normal|13px|none|0]]></p:property><p:property name="textAlign"><![CDATA[0,0]]></p:property></p:metadata>
+            <rect x="0" y="0" style="fill: none; stroke: none; visibility: hidden; display: none;" p:name="bgRect" id="b4e666257fb64ee8a58bfea8945c56b5" width="356.0625" height="14.671875"/>
+            <text xml:space="preserve" p:name="text" id="fef2e4f9e44e40409c6a0fce1d50041d" style="fill: rgb(0, 0, 0); fill-opacity: 1; font-family: &quot;Liberation Sans&quot;, Arial, sans-serif; font-size: 13px; font-weight: normal; font-style: normal; text-decoration: none;"><tspan x="0" y="0">"C:\Users\vince\Downloads\UML ACTIVITY PROGRAM.epgz"</tspan></text>
+        </g>
 
 UML Class Diagram (10 Marks)
 The student should add a full class diagram here
