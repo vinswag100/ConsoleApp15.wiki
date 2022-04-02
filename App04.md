@@ -31,10 +31,12 @@ Web Version or Web Front End
 Save posts in a database
 Design
 UML: Use Case Diagram (16 marks)
-Diagram
+![image](https://user-images.githubusercontent.com/91390530/161395821-59bce0b2-d29a-42fd-899e-360178573750.png
 
 UML: Class Diagram (14 marks)
 Class Diagram
+![image](https://user-images.githubusercontent.com/91390530/161395845-1c51aa83-52c8-40bb-a389-cef61000ca8f.png)
+
 
 Testing (18 marks)
 Application Working
