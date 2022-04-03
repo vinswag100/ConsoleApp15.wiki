@@ -68,11 +68,12 @@ Unlike Post
 
 Black Box Testing
 
+
 Evaluation (10 Marks)
 The student should add five limitations or useful extensions that could be added to the application
 
-Improvement 
-Improvement
-Improvement
-Improvement
-Improvement
+To fix my errors
+To create specific coding
+I couldnt make a web application due to not knowing how
+Pay attention to what i design because my app didnt fully run
+Read ahead
