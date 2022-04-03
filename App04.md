@@ -72,8 +72,8 @@ Black Box Testing
 Evaluation (10 Marks)
 The student should add five limitations or useful extensions that could be added to the application
 
-To fix my errors
-To create specific coding
-I couldnt make a web application due to not knowing how
-Pay attention to what i design because my app didnt fully run
-Read ahead
+1.To fix my errors
+2.To create specific coding
+3.I couldnt make a web application due to not knowing how
+4.Pay attention to what i design because my app didnt fully run
+5.Read ahead
